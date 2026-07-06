@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>BeenTo — my travel map</title>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="map"></div>
+
+  <header id="topbar">
+    <div id="brand">🌍 BeenTo</div>
+    <div id="searchbox">
+      <input id="search-input" type="text" placeholder="Search a place or country…" autocomplete="off" />
+      <ul id="search-results" hidden></ul>
+    </div>
+    <div id="toolbar">
+      <button id="btn-add-place" class="tool" title="Click the map to drop a pin">📍 Add place</button>
+      <button id="btn-add-hike" class="tool" title="Import a GPX/KML track">🥾 Add hike</button>
+      <input id="track-file" type="file" accept=".gpx,.kml" hidden />
+    </div>
+    <div id="stats"></div>
+  </header>
+
+  <div id="layerbox">
+    <label><input type="checkbox" id="layer-countries" checked /> Countries</label>
+    <label><input type="checkbox" id="layer-regions" checked /> Regions</label>
+    <label><input type="checkbox" id="layer-places" checked /> Places</label>
+    <label><input type="checkbox" id="layer-hikes" checked /> Hikes</label>
+  </div>
+
+  <aside id="panel" hidden>
+    <button id="panel-close" title="Close">✕</button>
+    <div id="panel-content"></div>
+  </aside>
+
+  <div id="lightbox" hidden>
+    <img id="lightbox-img" alt="" />
+  </div>
+
+  <div id="hint" hidden></div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

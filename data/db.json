@@ -1,0 +1,291 @@
+{
+  "entries": [
+    {
+      "id": "bc16ae94-14f7-42d9-bab5-f656de36894c",
+      "type": "country",
+      "name": "Germany",
+      "ref": "DE",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "0ddcba61-9dbc-46a4-8dfd-a4db10f580d2",
+      "type": "country",
+      "name": "China",
+      "ref": "CN",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "b9263d3d-0faa-4850-ba2b-93b5f964af4e",
+      "type": "region",
+      "name": "Guangdong",
+      "ref": "CHN-1180",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "1d6e7faf-def7-4651-a140-43158da1d454",
+      "type": "region",
+      "name": "Xinjiang",
+      "ref": "CHN-1756",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "aac0c348-0912-4d0d-8464-9b4591d67d5e",
+      "type": "region",
+      "name": "Beijing",
+      "ref": "CHN-1155",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "3d876444-62ce-423d-a907-e2b5282f2e4a",
+      "type": "region",
+      "name": "Beijing",
+      "ref": "CHN-1155",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "8c1de0cc-adcd-4d42-8f56-b99030a69727",
+      "type": "country",
+      "name": "Kyrgyzstan",
+      "ref": "KG",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "a3350457-c6d7-44a6-9fe4-399023fa0dc0",
+      "type": "hike",
+      "name": "Ak-Suu Transverse (Jyrgalan Region)",
+      "ref": "a3350457-c6d7-44a6-9fe4-399023fa0dc0.gpx",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [
+        {
+          "file": "IMG_4172.JPG",
+          "thumb": "thumb_IMG_4172.JPG.jpg"
+        }
+      ]
+    },
+    {
+      "id": "a5869b1b-a7dc-42f1-bc8d-803a96f71318",
+      "type": "region",
+      "name": "Heilongjiang",
+      "ref": "CHN-1839",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "01654407-26fa-46e5-b659-2f7d0617422e",
+      "type": "region",
+      "name": "Tianjin",
+      "ref": "CHN-1816",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "9d9708fd-6053-49ea-92e0-1a5f03874037",
+      "type": "region",
+      "name": "Hebei",
+      "ref": "CHN-1811",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "4b308b36-7a59-47df-80c8-ae15997527fe",
+      "type": "region",
+      "name": "Shandong",
+      "ref": "CHN-1814",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "dfc0ccf7-159c-46cf-ad39-895e006a9d3e",
+      "type": "region",
+      "name": "Shanghai",
+      "ref": "CHN-1819",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "2ce337e7-2b6e-4652-abad-bf0738a0c49d",
+      "type": "region",
+      "name": "Zhejiang",
+      "ref": "CHN-1820",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "b781b11c-c436-4914-93e5-8e29a8b6b8c6",
+      "type": "region",
+      "name": "Jiangsu",
+      "ref": "CHN-1818",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "CN"
+    },
+    {
+      "id": "06dd5ed0-eff7-4384-84b0-786c2bf2b1f6",
+      "type": "place",
+      "name": "Suzhou City",
+      "ref": {
+        "lat": 31.311123,
+        "lng": 120.621288
+      },
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "d47dd319-2bef-4b0c-be93-b7558bae3396",
+      "type": "country",
+      "name": "Hong Kong",
+      "ref": "HK",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "35539f60-06cb-4842-bfd4-f1ef13e727f5",
+      "type": "country",
+      "name": "Taiwan",
+      "ref": "TW",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "88d68820-ad4e-4538-8229-0ceb6effd223",
+      "type": "country",
+      "name": "Philippines",
+      "ref": "PH",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "3ac91f4a-f8da-458a-a1c0-7f963e848098",
+      "type": "place",
+      "name": "Camiguin",
+      "ref": {
+        "lat": 9.168201,
+        "lng": 124.713708
+      },
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [
+        "Theotime"
+      ],
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "80ab3f99-3ec6-4a3e-a4a1-3e6aef80174b",
+      "type": "region",
+      "name": "Salzburg",
+      "ref": "AUT-2327",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": [],
+      "country": "AT"
+    },
+    {
+      "id": "1f4a60e4-8c59-4b2a-92b6-afea73d97806",
+      "type": "place",
+      "name": "Wurmkopf",
+      "ref": {
+        "lat": 47.456688,
+        "lng": 12.927776
+      },
+      "dateFrom": "2026-07-04",
+      "dateTo": "2026-07-04",
+      "companions": [
+        "Luca Ricci",
+        "Fabian Fronius",
+        "Andreas",
+        "Christian",
+        "Tobias"
+      ],
+      "notes": "",
+      "photos": []
+    },
+    {
+      "id": "65335049-f105-4d6b-9c9d-d615f23b6fad",
+      "type": "country",
+      "name": "Austria",
+      "ref": "AT",
+      "dateFrom": null,
+      "dateTo": null,
+      "companions": [],
+      "notes": "",
+      "photos": []
+    }
+  ]
+}
